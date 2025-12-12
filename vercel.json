@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ],
+  "env": {
+    "AUTH_SERVICE_URL": "@auth_service_url",
+    "APPOINTMENT_SERVICE_URL": "@appointment_service_url",
+    "NOTIFICATION_SERVICE_URL": "@notification_service_url"
+  }
+}
